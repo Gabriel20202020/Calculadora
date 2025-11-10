@@ -14,42 +14,44 @@
         <div class="Botoes">
             <!--Primeira linha de botões-->
             <div class="Linha-botoes">
-                <button class="Botao-Limpar">C</button>
-                <button class="Operador">/</button>
-                <button class="Operador">*</button>
+                <button class="Botao-Limpar" onclick=" limparTela()">C</button>
+                <button class="Operador" onclick="adicionarValor(`/`)">/</button>
+                <button class="Operador" onclick="adicionarValor(`*`)">*</button>
                 <button class="Apagar">Del</button>
             </div>
 
             <!--Segunda linha de botões-->
             <div class="Linha-botoes">
-                <button>7</button>
-                <button>8</button>
-                <button>9</button>
-                <button class="Operador">-</button>
+                <button onclick="adicionarValor (`7`)">7</button>
+                <button onclick="adicionarValor (`8`)">8</button>
+                <button onclick="adicionarValor (`9`)">9</button>
+                <button class="Operador" onclick="adicionarValor (`-`)" >-</button>
             </div>
 
             <!--Terceira linha de botões-->
             <div class="Linha-botoes">
-                <button>4</button>
-                <button>5</button>
-                <button>6</button>
-                <button class="Operador">+</button>
+                <button onclick="adicionarValor (`4`)">4</button>
+                <button onclick="adicionarValor (`5`)">5</button>
+                <button onclick="adicionarValor (`6`)">6</button>
+                <button class="Operador" onclick="adicionarValor (`+`)">+</button>
             </div>
 
             <!--Quarta linha-->
             <div class="Linha-botoes">
-                <button>1</button>
-                <button>2</button>
-                <button>3</button>
-                <button class="Botao-Igual">=</button>
+                <button onclick="adicionarValor (`1`)">1</button>
+                <button onclick="adicionarValor (`2`)">2</button>
+                <button onclick="adicionarValor (`3`)">3</button>
+                <button class="Botao-Igual" onclick="calcularResultado()">=</button>
             </div>
 
             <!--Quinta Linha-->
             <div class="Linha-botoes">
-                <button class="Botao-zero">0</button>
-                <button>.</button>
+                <button onclick="adicionarValor(`0`)" class="Botao-zero">0</button>
+                <button onclick="adicionarValor(`.`)">.</button>
             </div>
         </div>
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
